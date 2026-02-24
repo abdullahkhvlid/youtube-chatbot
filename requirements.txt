@@ -1,0 +1,9 @@
+
+streamlit
+youtube-transcript-api
+langchain-google-genai
+langchain-community
+langchain-huggingface
+faiss-cpu
+tiktoken
+sentence-transformers
